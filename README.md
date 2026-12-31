@@ -1,4 +1,4 @@
-# TENGlish Android 测试版下载
+# TENGlish Android 正式版下载
 
 [下载 TENGlish Android 0.1.20（21）安装包](https://github.com/cleantengflight/tenglish-android-downloads/releases/download/v0.1.20-21/TENGlish-0.1.20-21-cn.apk) · 21.1 MB · [更新说明与校验文件](https://github.com/cleantengflight/tenglish-android-downloads/releases/tag/v0.1.20-21)
 
@@ -19,7 +19,7 @@
 
 下载 `.apk` 后直接打开。已安装旧版的用户可直接覆盖更新。遇到签名错误请保留原应用和学习数据，并反馈问题。
 
-这是公开下载的测试 APK，不代表已通过安卓应用商店审核。真机体验仍需反馈，朗读需要手机安装对应的离线英语音色。
+本版由 GitHub 分发。已安装 0.1.20（21）测试版的用户无需重复安装，正式版沿用同一份签名安装包。朗读需要手机安装相应的离线英语音色。
 
 [安装与使用](INSTALL.md) · [隐私说明](PRIVACY.md) · [本版更新](https://github.com/cleantengflight/tenglish-android-downloads/releases/tag/v0.1.20-21) · [历史说明与资源来源](RELEASE_NOTES.md)
 
